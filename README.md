@@ -1,12 +1,4 @@
-# Lalit Dubey — Portfolio
-
-Static website; no dependencies or build required.
-
-## Publish on GitHub Pages
-1. Create a public repository on GitHub (e.g. `lalit-portfolio`).
-2. Extract the ZIP and upload the files directly to the repository root. Commit to `main`.
-3. Open Settings → Pages → Build and deployment → Deploy from a branch. Select `main` and `/ (root)`, then Save.
-4. GitHub will display your published URL when deployment completes.
+# Static website; no dependencies or build required.
 
 ## Manage the site
 - `index.html`: biography, contact, stats and services. Confirm that 400+ means videos edited before publishing.
