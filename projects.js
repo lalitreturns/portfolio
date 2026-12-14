@@ -1,3 +1,4 @@
+
 // Portfolio project preview
 const projects = [
   {
@@ -49,8 +50,5 @@ projects.forEach((project) => {
 
   grid.append(card);
 
-  // Explicit play attempt supports browsers that allow muted autoplay.
-  video.play().catch(() => {
-    // Browser autoplay policy may require the visitor to press Play.
-  });
+  video.play().catch(() => {});
 });
